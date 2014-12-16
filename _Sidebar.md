@@ -1,7 +1,7 @@
 # [Pasha][home]
 * [How Pasha works][AboutPasha]
 * Development
- * [Setting up the environment][setup]
+ * [Set up the environment][setup]
  * [Testing][testing]
  * [Contribution][contribution]
  * [CoffeeScript style guide][home]
