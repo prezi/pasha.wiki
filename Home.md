@@ -1,2 +1,2 @@
 #Pasha
-![Smart Router](doc/pasha.jpg)
+![Pasha](https://github.com/prezi/pashaDoc/doc/pasha.jpg)
