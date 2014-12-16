@@ -1,0 +1,1 @@
+Pasha does have tests. You can run the tests with this command: ``./run_scripts/run_tests.sh``
