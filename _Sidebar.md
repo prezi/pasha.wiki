@@ -1,6 +1,5 @@
-# Pasha
-* [Home][home]
-* [How is Pasha working][AboutPasha]
+# [Pasha][home]
+* [How Pasha works][AboutPasha]
 * Development
  * [Setting up the environment][setup]
  * [Testing][testing]
