@@ -4,7 +4,7 @@
  * [Set up the environment][setup]
  * [Testing][testing]
  * [Contribution][contribution]
- * [CoffeeScript style guide][home]
+ * [CoffeeScript style guide][guideStyle]
 * User manual
  * [Running Pasha][runningPasha]
  * [Useage][useage]
