@@ -1,2 +1,2 @@
 #Pasha
-![Pasha](doc/pasha.jpg)
+![Pasha](https://github.com/prezi/pashaDoc/blob/master/doc/pasha.jpg)
