@@ -36,7 +36,7 @@ e.g. pasha whois elvis
 ```
 ## Changelog Module
 
-This module makes Pasha capable of sending events to Changelog and query it for recent events.
+[Changelog](https://github.com/prezi/changelog) aims to answer the question "what's changed in the last hour?" in a distributed system. Very useful to have when the proverbial bad things hit the proverbial ventilation hardware. It can drastically drop mean time to recovery. Use can easily get information from Pasha by using Pasha commands
 
 ### Commands
 
@@ -51,19 +51,63 @@ pasha changelog add <event>
 e.g. pasha changelog add Elvis restarted HAProxy on lb5
 ```
 
+## Dashboard Module
+During a prio1 situation you want to focus on graphs relevant to the outage and Pasha can help you with that. You can add and remove your graphs by using Pasha commands. You can also customize graphs by adding and removing metrics. In this module you can use "graph" or "graphite" command to make changes in the dashboard.
+
+### Commands
+Adding a graph to the dashboard
+```
+pasha graph/graphite add <graph_name> <graph_url>
+e.g.: pasha graphite add client_errors https://dashboard.mysite.com/Client+errors/warnings
+```
+
+Removing a graph from the dashboard
+```
+pasha graph/graphite remove <graph_name>
+```
+
+Lists all names and urls of the graphs in the dashboard
+```
+pasha graph/graphite list
+```
+
+Adds a target (metric) to certain graph
+```
+pasha graph/graphite target add <graph_name> <target>
+```
+
+Remove a target (metric) from certain graph
+```
+pasha graph/graphite target remove <graph_name> <target>
+```
+
+Lists all metrics of certain graph
+```
+pasha graph/graphite target <graph_name> list
+```
+
+Lists the available commands to manipulate the dashboard
+```
+pasha graph/graphite help
+```
+
+
 ## Pagerduty Module
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Pasha integrates with [PagerDuty](http://www.pagerduty.com/). You can send notifications to any PD service, users who are subscribe to that service will get notified by emails or SMS messages on their phone.
 
 ### Commands
 
-Trigger event:
+triggers an alert to the specified service
 ```
-pasha alert trigger  <service_name> <alert_description>:
-e.g. pasha alert trigger Test_event now
+pasha alert trigger <service_name> <alert_description>
+e.g.: pasha alert trigger test_service "Alerting test service"
 ```
-List current events from Pagerduty :
+lists the details of the active Pagerduty alerts
 ```
 pasha alert list
-
+```
+responds with a description for alert subcommands
+```
+pasha alert help
 ```
