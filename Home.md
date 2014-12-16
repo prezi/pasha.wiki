@@ -1,1 +1,2 @@
-Welcome to the pashaDoc wiki!
+#Pasha
+![Smart Router](doc/pasha.jpg)
