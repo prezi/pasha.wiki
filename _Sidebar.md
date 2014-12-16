@@ -10,7 +10,7 @@
  * [Modules][modules]
 
 [home]: https://github.com/prezi/pashaDoc/wiki
-[AboutPasha]: https://github.com/prezi/pashaDoc/wiki/How-is-Pasha-working%3F
+[AboutPasha]: https://github.com/prezi/pashaDoc/wiki/How-Pasha-works
 [setup]: https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment
 [testing]: https://github.com/prezi/pashaDoc/wiki/Testing
 [runningPasha]: https://github.com/prezi/pashaDoc/wiki/Running-Locally
