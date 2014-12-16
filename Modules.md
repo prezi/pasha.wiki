@@ -50,7 +50,19 @@ Send events to Changelog:
 pasha changelog add <event>
 e.g. pasha changelog add Elvis restarted HAProxy on lb5
 ```
+## Provision Module
+Sometimes you need to reboot some of your servers or run chef on your nodes. Pasha is capable of doing that for you by issuing specific commands. You need to configure
+### Commands
+Run chef on the specified nodes
+```
+pasha runchef <knife_search_criteria>
+```
 
+Reboot the selected nodes
+```
+pasha reboot <knife_search_criteria>
+```
+	
 ## Dashboard Module
 During a prio1 situation you want to focus on graphs relevant to the outage and Pasha can help you with that. You can add and remove your graphs by using Pasha commands. You can also customize graphs by adding and removing metrics. In this module you can use "graph" or "graphite" command to make changes in the dashboard.
 
