@@ -24,7 +24,10 @@ coffeelint <filename>
 e.g.: coffeelint test/pasha_main_test.coffee
 ```
 If it is fine, then create a pull request for that. Explain in details what have you done (what is the bug you fixed / what is the feature you implemented), how you did you do that and if you already know some bugs, then not forget to mention them.
-When your request is ready and sent, then you have to wait. The Pasha dev team will review the code and if it necessary then they will put some comments that you need to fix. If it is done, then it is done!
+
+When your request is ready and sent, then you have to wait. The Pasha dev team will review the code and if it necessary then they will put some comments that you need to fix.
+
+If it is done, then it is done!
 
 ###Being proud of your work
 ![](http://4.bp.blogspot.com/-nQf59y8n2tc/TZ53c3O9wbI/AAAAAAAAANg/i40lMtqj3TI/s1600/proud+cat.jpg)
