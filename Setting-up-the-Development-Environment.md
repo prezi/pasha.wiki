@@ -1,6 +1,8 @@
 #Requirements
  * [Redis](https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment#redis)
  * [Node] (https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment#node)
+ * [Configuring Pasha](https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment#configuration)
+
 
 ## Redis
 You will need redis for Pasha's brain (the in-memory storage). Although Hubot is capable of running without a redis server listening (on the default port 6379) in production it uses redis, so you will get a behavior that is more close to the production env if you install redis.
