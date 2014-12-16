@@ -36,7 +36,7 @@ e.g. pasha whois elvis
 ```
 ## Changelog Module
 
-This module makes Pasha capable of sending events to Changelog and query it for revent events.
+This module makes Pasha capable of sending events to Changelog and query it for recent events.
 
 ### Commands
 
