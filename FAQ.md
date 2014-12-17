@@ -1,8 +1,8 @@
 * [What is it all about?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-it-all-about)
-* [How can I communicate with Pasha?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-it-all-about)
-* [What is Hubot?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-it-all-about)
-* [What is CoffeScript?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-it-all-about)
-* [What is prio1 playbook?](https://github.com/prezi/pashaDoc/wiki/FAQ#can-i-contribute)
+* [How can I communicate with Pasha?](https://github.com/prezi/pashaDoc/wiki/FAQ#how-can-i-communicate-with-pasha)
+* [What is Hubot?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-hubot)
+* [What is CoffeScript?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-coffescript)
+* [What is prio1 playbook?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-prio1-playbook)
 * [Who developed Pasha?](https://github.com/prezi/pashaDoc/wiki/FAQ#who-developed-pasha)
 * [What license do you use?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-license-do-you-use)
 
