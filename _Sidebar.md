@@ -9,6 +9,7 @@
  * [Running Pasha][runningPasha]
  * [Useage][useage]
  * [Modules][modules]
+ * [FAQ][faq]
 
 [home]: https://github.com/prezi/pashaDoc/wiki
 
@@ -19,8 +20,8 @@
 [contribution]: https://github.com/prezi/pashaDoc/wiki/Contribution
 [runningPasha]: https://github.com/prezi/pashaDoc/wiki/Running-Locally
 [guideStyle]: https://github.com/prezi/pashaDoc/wiki/CoffeeScript-style-guide
-
 [useage]: https://github.com/prezi/pashaDoc/wiki/Useage
 [modules]: https://github.com/prezi/pashaDoc/wiki/Modules
+[faq]: https://github.com/prezi/pashaDoc/wiki/FAQ
 
 
