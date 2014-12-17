@@ -40,3 +40,26 @@ npm install
 ## Configuration
 
 Pasha tries to load a configuration file from ```/etc/prezi/pasha/pasha.cfg``` to load credentials and be able to connect to HipChat and other services that need authentication.
+###pasha.cfg example
+    BOT_NAME=pasha
+    HUBOT_HIPCHAT_JID=
+    HUBOT_HIPCHAT_PASSWORD=
+    HUBOT_HIPCHAT_ROOMS=
+
+    HIPCHAT_API_TOKEN=
+    HIPCHAT_RELAY_ROOMS=
+
+    HANGOUT_URL=https://plus.google.com/hangouts/......
+
+    HTTP_BASIC_AUTH_USER=changelogUser
+    HTTP_BASIC_AUTH_PASSWORD=changelogAuthPassword
+    
+    PASHA_EMAIL_ADDRESS=pasha@company.com
+    OUTAGE_EMAIL_ADDRESS=
+
+    PAGERDUTY_SERVICE_API_KEY=
+    CHANGELOG_HOST_NAME=changelog.company.com
+    PAGERDUTY_HOST_NAME=company.pagerduty.com
+    PROVISION_HOST_NAME=provision.company.com
+    PRIO1_PLAYBOOK_HREF=http://company.com/prio1-playbook
+
