@@ -1,4 +1,4 @@
-# [Pasha][home]
+# [Pasha]()
 * [How Pasha works][AboutPasha]
 * Development
  * [Set up the environment][setup]
