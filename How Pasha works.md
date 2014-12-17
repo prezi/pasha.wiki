@@ -5,4 +5,4 @@ Pasha is designated to be modular and easily extendible so if you have any new m
 
 This sketch can help you to understand the big picture:
 
-![](../blob/master/doc/pasha_sketch.png)
+![](../raw/master/doc/pasha_sketch.png)
