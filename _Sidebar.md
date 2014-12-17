@@ -8,10 +8,10 @@
 * User manual
  * [Running Pasha][runningPasha]
  * [Useage][useage]
- * [Modules][modules]
-* [FAQ][faq]
+ * [Modules](modules)
+* [FAQ](FAQ)
 
-[home]: 
+
 
 [AboutPasha]: How-Pasha-works
 
@@ -21,7 +21,6 @@
 [runningPasha]: Running-Locally
 [guideStyle]: CoffeeScript-style-guide
 [useage]: Useage
-[modules]: Modules
-[faq]: FAQ
+
 
 
