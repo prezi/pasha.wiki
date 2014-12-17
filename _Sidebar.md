@@ -11,17 +11,17 @@
  * [Modules][modules]
 * [FAQ][faq]
 
-[home]: wiki
+[home]: 
 
 [AboutPasha]: How-Pasha-works
 
-[setup]: https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment
-[testing]: https://github.com/prezi/pashaDoc/wiki/Testing
-[contribution]: https://github.com/prezi/pashaDoc/wiki/Contribution
-[runningPasha]: https://github.com/prezi/pashaDoc/wiki/Running-Locally
-[guideStyle]: https://github.com/prezi/pashaDoc/wiki/CoffeeScript-style-guide
-[useage]: https://github.com/prezi/pashaDoc/wiki/Useage
-[modules]: https://github.com/prezi/pashaDoc/wiki/Modules
-[faq]: https://github.com/prezi/pashaDoc/wiki/FAQ
+[setup]: Setting-up-the-Development-Environment
+[testing]: Testing
+[contribution]: Contribution
+[runningPasha]: Running-Locally
+[guideStyle]: CoffeeScript-style-guide
+[useage]: Useage
+[modules]: Modules
+[faq]: FAQ
 
 
