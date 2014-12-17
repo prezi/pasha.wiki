@@ -1,7 +1,7 @@
 #Requirements
- * [Redis](https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment#redis)
- * [Node] (https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment#node)
- * [Configuring Pasha](https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment#configuration)
+ * [Redis](#redis)
+ * [Node] (#node)
+ * [Configuring Pasha](#configuration)
 
 
 ## Redis
@@ -62,4 +62,4 @@ Pasha tries to load a configuration file from ```/etc/prezi/pasha/pasha.cfg``` t
     PAGERDUTY_HOST_NAME=company.pagerduty.com
     PROVISION_HOST_NAME=provision.company.com
     PRIO1_PLAYBOOK_HREF=http://company.com/prio1-playbook
-
+    PRIO1_MONITORED_WEBSITE=company.com
