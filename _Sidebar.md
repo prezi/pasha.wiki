@@ -1,26 +1,15 @@
 # [Pasha]()
-* [How Pasha works][AboutPasha]
+* [How Pasha works](How-Pasha-works)
 * Development
- * [Set up the environment][setup]
- * [Testing][testing]
- * [Contribution][contribution]
- * [CoffeeScript style guide][guideStyle]
+ * [Set up the environment](Setting-up-the-Development-Environment)
+ * [Testing](testing)
+ * [Contribution](contribution)
+ * [CoffeeScript style guide](CoffeeScript-style-guide)
 * User manual
- * [Running Pasha][runningPasha]
- * [Useage][useage]
+ * [Running Pasha](Running-Locally)
+ * [Useage](Useage)
  * [Modules](modules)
 * [FAQ](FAQ)
-
-
-
-[AboutPasha]: How-Pasha-works
-
-[setup]: Setting-up-the-Development-Environment
-[testing]: Testing
-[contribution]: Contribution
-[runningPasha]: Running-Locally
-[guideStyle]: CoffeeScript-style-guide
-[useage]: Useage
 
 
 
