@@ -1,31 +1,33 @@
-What is it all about?
+###What is it all about?
+
 Pasha is a chatbot that helps you to boost the level of communication and decrease the time to recover during an outage. It is based on GitHub's Hubot.
 
-How can I communicate with Pasha?
+###How can I communicate with Pasha?
+
 Pasha is listening in chatrooms and you can send dedicated message to him, e.g.:
-``
+```
 pasha prio1 start
-``
+```
 You can check the [useage](https://github.com/prezi/pashaDoc/wiki/Useage) page for more information.
 
-What is Hubot?
+###What is Hubot?
 [Hubot](https://github.com/github/hubot) is a chat bot, modeled after GitHub's Campfire bot. It can be extended to fit for multiple purposes.
 
-What is CoffeScript?
+###What is CoffeScript?
 [CoffeeScript](http://coffeescript.org/) is a little language that compiles into JavaScript. Underneath that awkward Java-esque patina, JavaScript has always had a gorgeous heart. CoffeeScript is an attempt to expose the good parts of JavaScript in a simple way.
 Hubot and thus Pasha is written in CoffeeScript.
 
-What is prio1 playbook?
+###What is prio1 playbook?
 If you have to deal with outages frequently then it can be a good practice to have a guideline that you and your colleagues can follow during a prio1. Pasha can show this url, you just need to paste the location of it to the configuration file.
 
-Can I contribute?
+###Can I contribute?
 Yes, you are welcome to do that. For more information, visit our [contribution page](https://github.com/prezi/pashaDoc/wiki/Contribution).
 
-Who developed Pasha?
+###Who developed Pasha?
 Pasha was developed by Péter Csizsek and got extended and made open-source by Alaa Shafaee, Balázs Dano, Ferenc Murcsik and Mohammed Showaib with the help of Péter Csizsek, Omar El-Mohandes and Mihály Köles.
 
-What licence do you use?
-Pasha uses [Apache 2.0 licence](http://www.apache.org/licenses/LICENSE-2.0)
+###What license do you use?
+Pasha uses [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0)
 
 
 
