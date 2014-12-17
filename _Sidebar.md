@@ -11,9 +11,9 @@
  * [Modules][modules]
 * [FAQ][faq]
 
-[home]: https://github.com/prezi/pashaDoc/wiki
+[home]: wiki
 
-[AboutPasha]: https://github.com/prezi/pashaDoc/wiki/How-Pasha-works
+[AboutPasha]: How-Pasha-works
 
 [setup]: https://github.com/prezi/pashaDoc/wiki/Setting-up-the-Development-Environment
 [testing]: https://github.com/prezi/pashaDoc/wiki/Testing
