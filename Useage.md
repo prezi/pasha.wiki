@@ -13,4 +13,4 @@ pasha> Is there a prio1? If yes, please register it with "pasha prio1 start <des
 ```
 
 ##Further resources
-   * [Modules](https://github.com/prezi/pashaDoc/wiki/Modules)
+   * [Modules](Modules)
