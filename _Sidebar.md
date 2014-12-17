@@ -9,7 +9,7 @@
  * [Running Pasha][runningPasha]
  * [Useage][useage]
  * [Modules][modules]
- * [FAQ][faq]
+* [FAQ][faq]
 
 [home]: https://github.com/prezi/pashaDoc/wiki
 
