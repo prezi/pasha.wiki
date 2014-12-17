@@ -1,3 +1,11 @@
+* [What is it all about?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-it-all-about)
+* [How can I communicate with Pasha?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-it-all-about)
+* [What is Hubot?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-it-all-about)
+* [What is CoffeScript?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-is-it-all-about)
+* [What is prio1 playbook?](https://github.com/prezi/pashaDoc/wiki/FAQ#can-i-contribute)
+* [Who developed Pasha?](https://github.com/prezi/pashaDoc/wiki/FAQ#who-developed-pasha)
+* [What license do you use?](https://github.com/prezi/pashaDoc/wiki/FAQ#what-license-do-you-use)
+
 ###What is it all about?
 
 Pasha is a chatbot that helps you to boost the level of communication and decrease the time to recover during an outage. It is based on GitHub's Hubot.
