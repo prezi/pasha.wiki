@@ -6,7 +6,7 @@
  * [Contribution](contribution)
  * [CoffeeScript style guide](CoffeeScript-style-guide)
 * User manual
- * [Running Pasha](Pasha-scripts#testing-pasha)
+ * [Running Pasha](Pasha-scripts#running-pasha)
  * [Useage](Useage)
  * [Modules](modules)
 * [FAQ](FAQ)
