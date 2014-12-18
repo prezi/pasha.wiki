@@ -2,7 +2,7 @@
  * [Redis](#redis)
  * [Node] (#node)
  * [Configuring Pasha](#configuration)
- * [pasha.cfg example](#pasha.cfg-example)
+ * [pasha.cfg example](#pashacfg-example)
 
 
 ## Redis
@@ -41,7 +41,8 @@ npm install
 ## Configuration
 
 Pasha tries to load a configuration file from ```/etc/prezi/pasha/pasha.cfg``` to load credentials and be able to connect to HipChat and other services that need authentication.
-###pasha.cfg example
+
+## pasha.cfg example
     BOT_NAME=pasha
     HUBOT_HIPCHAT_JID=somenumbers@chat.hipchat.com
     HUBOT_HIPCHAT_PASSWORD=xyz1234354
