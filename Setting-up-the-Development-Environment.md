@@ -2,6 +2,7 @@
  * [Redis](#redis)
  * [Node] (#node)
  * [Configuring Pasha](#configuration)
+ * [pasha.cfg example](#pasha.cfg-example)
 
 
 ## Redis
