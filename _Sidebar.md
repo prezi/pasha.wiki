@@ -2,11 +2,11 @@
 * [How Pasha works](How-Pasha-works)
 * Development
  * [Set up the environment](Setting-up-the-Development-Environment)
- * [Testing](testing)
+ * [Testing](Pasha-scripts#testing-pasha)
  * [Contribution](contribution)
  * [CoffeeScript style guide](CoffeeScript-style-guide)
 * User manual
- * [Running Pasha](Running-Locally)
+ * [Running Pasha](Pasha-scripts#testing-pasha)
  * [Useage](Useage)
  * [Modules](modules)
 * [FAQ](FAQ)
