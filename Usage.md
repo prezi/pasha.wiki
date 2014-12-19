@@ -12,4 +12,4 @@ pasha> Is there a prio1? If yes, please register it with
 ```
 
 ##Further resources
-   * [Modules](Modules)
+   * [Modules and commands](Modules-and-commands)
