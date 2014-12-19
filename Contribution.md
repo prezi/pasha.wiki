@@ -21,7 +21,7 @@ If you are ready with that, you can start working.
 Pasha do have [tests](Testing) When you contribute, please always write tests. When you create a new module then write unit tests as well as an integration test for it. 
 
 ###Create a pull request
-After you are ready with your improvement, first check your code with Coffelint, you can do that by using the command
+After you are ready with your improvement, first check your code with [Coffelint](http://www.coffeelint.org/), you can do that by using the command
 ```
 coffeelint <filename>
 e.g.: coffeelint test/pasha_main_test.coffee
