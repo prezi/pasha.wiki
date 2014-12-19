@@ -8,7 +8,7 @@
  * [Running Pasha](Running-Pasha)
  * [Testing](Testing)
  * [Usage](Usage)
- * [Modules](modules)
+ * [Modules and commands](Modules-and-commands)
 * [FAQ](FAQ)
 
 
