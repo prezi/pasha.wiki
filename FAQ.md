@@ -16,7 +16,7 @@ Pasha is listening in chatrooms and you can send dedicated message to him, e.g.:
 ```
 pasha prio1 start
 ```
-You can check the [useage](Useage) page for more information.
+You can check the [usage](Usage) page for more information.
 
 ###What is Hubot?
 [Hubot](https://github.com/github/hubot) is a chat bot, modeled after GitHub's Campfire bot. It can be extended to fit for multiple purposes.
@@ -35,7 +35,7 @@ Pasha can show this url, you just need to paste the location of it to the [confi
 Yes, you are welcome to do that. For more information, visit our [contribution page](Contribution).
 
 ###Who developed Pasha?
-Pasha was developed by Péter Csizsek and got extended and made open-source by Alaa Shafaee, Balázs Danó, Ferenc Murcsik and Mohammed Showaib with the help of Péter Csizsek, Omar El-Mohandes and Mihály Köles.
+Pasha was developed by [Péter Csizsek](https://github.com/csizsek) and got extended and made open-source by [Alaa Shafaee](https://github.com/alaashafaee), [Balázs Danó](https://github.com/balazsdano), [Ferenc Murcsik](https://github.com/ferencmurcsik) and [Mohammed Showaib](https://github.com/mshowaib) with the help of [Péter Csizsek](https://github.com/csizsek), [Omar El-Mohandes](https://github.com/OmarEl-Mohandes) and [Mihály Köles](https://github.com/nyuwec)
 
 ###What license do you use?
 Pasha uses [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0)
