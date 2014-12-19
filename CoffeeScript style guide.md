@@ -32,7 +32,7 @@ We added/changed a few points in it.
     * [Exceptions](#exceptions)
     * [Annotations](#annotations)
     * [Miscellaneous](#miscellaneous)
-    * [Useful resources](#useful_resources)
+    * [Useful resources](#useful-resources)
 
 <a name="code_layout"/>
 ## Code layout
