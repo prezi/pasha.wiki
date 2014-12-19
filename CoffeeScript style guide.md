@@ -7,15 +7,6 @@ This guideline presents our code-styling conventions for Pasha.
 This document was heavily inspired by Polarmobile's [Style Guide][polarmobile].
 We added/changed a few points in it.
 
-Useful resources:
-- Polarmobile's [Style Guide][polarmobile]
-- [PEP-8][pep8]: Style Guide for Python Code
-- Bozhidar Batsov's [Ruby Style Guide][ruby-style-guide]
-- [Google's JavaScript Style Guide][google-js-styleguide]
-- [Common CoffeeScript Idioms][common-coffeescript-idioms]
-- Thomas Reynolds' [CoffeeScript-specific Style Guide][coffeescript-specific-style-guide]
-- Jeremy Ashkenas' [code review][spine-js-code-review] of [Spine][spine-js]
-- The [CoffeeScript FAQ][coffeescript-faq]
 
 ## Table of Contents
 
@@ -41,6 +32,7 @@ Useful resources:
     * [Exceptions](#exceptions)
     * [Annotations](#annotations)
     * [Miscellaneous](#miscellaneous)
+    * [Useful resources](#useful_resources)
 
 <a name="code_layout"/>
 ## Code layout
@@ -478,6 +470,16 @@ console.log args... # Yes
 
 (a, b, c, rest...) -> # Yes
 ```
+
+##Useful resources
+- Polarmobile's [Style Guide][polarmobile]
+- [PEP-8][pep8]: Style Guide for Python Code
+- Bozhidar Batsov's [Ruby Style Guide][ruby-style-guide]
+- [Google's JavaScript Style Guide][google-js-styleguide]
+- [Common CoffeeScript Idioms][common-coffeescript-idioms]
+- Thomas Reynolds' [CoffeeScript-specific Style Guide][coffeescript-specific-style-guide]
+- Jeremy Ashkenas' [code review][spine-js-code-review] of [Spine][spine-js]
+- The [CoffeeScript FAQ][coffeescript-faq]
 
 [coffeescript]: http://jashkenas.github.com/coffee-script/
 [polarmobile]: https://github.com/polarmobile/coffeescript-style-guide
