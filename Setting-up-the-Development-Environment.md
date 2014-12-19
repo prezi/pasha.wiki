@@ -4,24 +4,6 @@
  * [Configuring Pasha](#configuration)
  * [pasha.cfg example](#pashacfg-example)
 
-
-## Redis
-You will need redis for Pasha's brain (the in-memory storage). Although Hubot is capable of running without a redis server listening (on the default port 6379) in production it uses redis, so you will get a behavior that is more close to the production env if you install redis.
-On a Mac it should be as easy as
-```
-brew install redis
-```
-
-
-(this installs redis-2.6.16)
-
-To run redis just type
-```
-redis-server
-```
-
-in a terminal window. Please note that you need to have redis-server running in a terminal while in another one you are running Pasha. Of course you can run redis-server in the background as a daemon.
-
 ## Node
 Hubot (and thus Pasha) is a Cooffeescript application (which at the end of the day gets comipled to Javascript) that runs in the Node.js Javascript engine.
 On a Mac it should be as easy as
@@ -37,6 +19,21 @@ After checking out the project from Git you can install the required npm package
 ```
 npm install
 ```
+## Redis
+You will need redis for Pasha's brain (the in-memory storage). Although Hubot is capable of running without a redis server listening (on the default port 6379) in production it uses redis, so you will get a behavior that is more close to the production env if you install redis.
+On a Mac it should be as easy as
+```
+brew install redis
+```
+
+(this installs redis-2.6.16)
+
+To run redis just type
+```
+redis-server
+```
+
+in a terminal window. Please note that you need to have redis-server running in a terminal while in another one you are running Pasha. Of course you can run redis-server in the background as a daemon.
 
 ## Configuration
 
