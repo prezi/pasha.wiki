@@ -11,8 +11,7 @@ On a Mac it should be as easy as
 brew install node
 ```
 
-(this installs node-0.10.25 and npm)
-
+If you use other system, then you can check the [node repo for an installation guide](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
 ## Node Modules
 Pasha has a package.json file in it's root directory. This contains the list of Node packages that are required to run it locally.
 After checking out the project from Git you can install the required npm packages by issuing the following command in Pasha's root directory
@@ -34,6 +33,8 @@ redis-server
 ```
 
 in a terminal window. Please note that you need to have redis-server running in a terminal while in another one you are running Pasha. Of course you can run redis-server in the background as a daemon.
+
+You can also check the [Redis Quick Start](http://redis.io/topics/quickstart) for more information about the installation and configuration
 
 ## Configuration
 
