@@ -1,11 +1,11 @@
 Pasha is designed to be modular and extensible. It has a main module with minimal functionality and modules to extend it.
 
-##Content
- * [Main Module] (#main-module)
- * [Changelog module](#changelog-module)
- * [Provision module](#provision-module)
- * [Dashboard module](#dashboard-module)
- * [Pagerduty module](#pagerduty-module)
+##Modules and commands
+ * [Main] (#main-module)
+ * [Changelog](#changelog-module)
+ * [Provision](#provision-module)
+ * [Dashboard](#dashboard-module)
+ * [Pagerduty](#pagerduty-module)
 
 ## Main Module
 
