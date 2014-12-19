@@ -37,6 +37,7 @@ in a terminal window. Please note that you need to have redis-server running in 
 You can also check the [Redis Quick Start](http://redis.io/topics/quickstart) for more information about the installation and configuration
 
 ## Configuration
+In the configuration file, you need to specify the credentials of the IM software and in which room is Pasha is going to listen as well as hostnames of the services you will use and the authentication. 
 
 Pasha tries to load a configuration file from ```/etc/prezi/pasha/pasha.cfg``` to load credentials and be able to connect to HipChat and other services that need authentication.
 
