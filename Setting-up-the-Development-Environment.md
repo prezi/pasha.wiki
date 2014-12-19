@@ -1,6 +1,6 @@
 #Requirements
- * [Redis](#redis)
  * [Node] (#node)
+ * [Redis](#redis)
  * [Configuring Pasha](#configuration)
  * [pasha.cfg example](#pashacfg-example)
 
