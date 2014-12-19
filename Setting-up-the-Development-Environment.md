@@ -45,7 +45,7 @@ Pasha tries to load a configuration file from ```/etc/prezi/pasha/pasha.cfg``` t
 ## pasha.cfg example
     BOT_NAME=pasha
     HUBOT_HIPCHAT_JID=somenumbers@chat.hipchat.com
-    HUBOT_HIPCHAT_PASSWORD=xyz1234354
+    HUBOT_HIPCHAT_PASSWORD=putTheHipchatPassHere
     HUBOT_HIPCHAT_ROOMS=roomID@conf.hipchat.com
 
     HIPCHAT_API_TOKEN=somekey
@@ -59,7 +59,7 @@ Pasha tries to load a configuration file from ```/etc/prezi/pasha/pasha.cfg``` t
     PASHA_EMAIL_ADDRESS=pasha@company.com
     OUTAGE_EMAIL_ADDRESS=outage@company.com
 
-    PAGERDUTY_SERVICE_API_KEY=pdapi123543
+    PAGERDUTY_SERVICE_API_KEY=Some_PD_Api_Key
     CHANGELOG_HOST_NAME=changelog.company.com
     PAGERDUTY_HOST_NAME=company.pagerduty.com
     PROVISION_HOST_NAME=provision.company.com
