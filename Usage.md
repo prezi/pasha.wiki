@@ -1,5 +1,3 @@
-In the [configuration file](Setting-up-the-Development-Environment#pashacfg-example), you need to specify the credentials of the IM software and in which room is Pasha is going to listen. 
-
 You can issue a command by typing in ``pasha ``.
 
 You can get help with `pasha help`, this displays the full list of commands and their usage.
