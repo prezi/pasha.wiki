@@ -9,7 +9,8 @@ Pasha is eager to help you! Whenever you type anything that includes the word "p
 
 ```
 user>  Guys, do we have a prio1? Our page is down
-pasha> Is there a prio1? If yes, please register it with "pasha prio1 start <description of the issue>
+pasha> Is there a prio1? If yes, please register it with
+ "pasha prio1 start <description of the issue>
 ```
 
 ##Further resources
