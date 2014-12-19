@@ -10,3 +10,8 @@ You need a Redis server to be able to use the Redis Brain module of Hubot.
 ###Testing Pasha
 
 Pasha does have tests. You can run the tests with this command: ``./run_scripts/run_tests.sh``
+
+To install all the dependencies, run 
+```
+sudo npm install
+```
