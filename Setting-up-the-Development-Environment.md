@@ -5,7 +5,7 @@
  * [pasha.cfg example](#pashacfg-example)
 
 ## Node
-Hubot (and thus Pasha) is a Cooffeescript application (which at the end of the day gets comipled to Javascript) that runs in the Node.js Javascript engine.
+Hubot (and thus Pasha) is a Coffeescript application (which at the end of the day gets compiled to Javascript) that runs in the Node.js Javascript engine.
 On a Mac it should be as easy as
 ```
 brew install node
@@ -15,7 +15,7 @@ brew install node
 
 ## Node Modules
 Pasha has a package.json file in it's root directory. This contains the list of Node packages that are required to run it locally.
-After checking out the project from Git you can install the required npm packages by issueing the following command in Pasha's root directory
+After checking out the project from Git you can install the required npm packages by issuing the following command in Pasha's root directory
 ```
 npm install
 ```
