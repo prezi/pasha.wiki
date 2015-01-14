@@ -64,3 +64,4 @@ Pasha tries to load a configuration file from ```/etc/prezi/pasha/pasha.cfg``` t
     PROVISION_HOST_NAME=provision.company.com
     PRIO1_PLAYBOOK_HREF=http://company.com/prio1-playbook
     PRIO1_MONITORED_WEBSITE=company.com
+    DASHBOARD_ACCESS_CONTROL_ALLOW_ORIGIN=https://dashboard.company.com/prio1
